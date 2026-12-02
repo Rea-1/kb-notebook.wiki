@@ -1,4 +1,4 @@
-# kb-notebook
+# Kilo-notebook
 #### Procedures:
 1. Installed KiloCode CLI using **npm**:
 - npm install -g @kilocode/cli
